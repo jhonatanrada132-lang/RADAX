@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RADAX NETWORK</title>
+    <style>
+        body { background: #000; color: #00ff41; font-family: 'Courier New', monospace; margin: 0; display: flex; flex-direction: column; align-items: center; min-height: 100vh; padding: 20px; }
+        .hidden { display: none; }
+        .box { border: 1px solid #00ff41; padding: 30px; text-align: center; border-radius: 10px; width: 100%; max-width: 350px; background: rgba(0,20,0,0.9); margin-top: 50px; }
+        h1 { text-shadow: 0 0 10px #00ff41; letter-spacing: 5px; }
+        input { width: 100%; padding: 12px; margin: 10px 0; background: #000; border: 1px solid #004411; color: #00ff41; box-sizing: border-box; outline: none; }
+        .btn { width: 100%; padding: 12px; background: transparent; border: 1px solid #00ff41; color: #00ff41; font-weight: bold; cursor: pointer; }
+        .btn:hover { background: #00ff41; color: #000; }
+        .link-card { background: rgba(0, 20, 0, 0.8); border: 1px solid #003311; border-radius: 10px; padding: 15px; margin-bottom: 15px; width: 100%; max-width: 380px; text-align: left; }
+        .tag { background: #004411; font-size: 0.6rem; padding: 2px 6px; border-radius: 4px; }
+        a.download { color: #00ff41; text-decoration: none; font-weight: bold; border: 1px solid #00ff41; padding: 5px 10px; display: inline-block; margin-top: 10px; }
+    </style>
+</head>
+<body>
+    <div id="login" class="box">
+        <h1>RADAX</h1>
+        <input type="text" id="u" placeholder="USUARIO">
+        <input type="password" id="p" placeholder="CONTRASEÑA">
+        <button class="btn" onclick="entrar()">ACCEDER</button>
+    </div>
+
+    <div id="content" class="hidden" style="width: 100%; max-width: 400px;">
+        <h1>RADAX</h1>
+        <p style="color: #008800; text-align: center;">> ENLACES ACTUALIZADOS</p>
+        
+        <div class="link-card">
+            <span class="tag">NUEVO</span>
+            <h3>NET PLUS V10 (12 DE MAYO)</h3>
+            <a href="LINK_AQUI" target="_blank" class="download">DESCARGAR</a>
+        </div>
+    </div>
+
+    <script>
+        function entrar() {
+            const user = document.getElementById('u').value.trim();
+            const pass = document.getElementById('p').value.trim();
+            if(user === "JHONATAN" && pass === "1128149530") {
+                document.getElementById('login').classList.add('hidden');
+                document.getElementById('content').classList.remove('hidden');
+            } else { alert("DATOS INCORRECTOS"); }
+        }
+    </script>
+</body>
+</html>
+
